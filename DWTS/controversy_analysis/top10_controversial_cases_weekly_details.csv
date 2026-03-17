@@ -1,0 +1,53 @@
+season,week,contestant_id,celebrity_name,judge_rank,fan_rank,controversy_index
+7,1,11,Rocco DiSpirito,11.0,1.0,10.0
+8,1,10,Steve-O,9.5,4.0,5.5
+8,2,10,Steve-O,13.0,1.0,12.0
+8,3,10,Steve-O,10.0,1.0,9.0
+8,4,10,Steve-O,8.0,1.0,7.0
+9,1,9,Kathy Ireland,12.5,1.0,11.5
+9,2,9,Kathy Ireland,11.5,3.0,8.5
+9,3,9,Kathy Ireland,12.0,3.0,9.0
+9,4,9,Kathy Ireland,9.5,3.0,6.5
+9,5,9,Kathy Ireland,8.5,4.0,4.5
+15,1,7,Pamela Anderson,13.0,2.0,11.0
+15,2,7,Pamela Anderson,12.0,2.0,10.0
+15,3,7,Pamela Anderson,10.5,2.0,8.5
+15,4,7,Pamela Anderson,8.5,5.0,3.5
+15,5,7,Pamela Anderson,8.0,1.0,7.0
+15,6,7,Pamela Anderson,8.0,1.0,7.0
+23,1,7,Rick Perry,13.0,4.0,9.0
+23,2,7,Rick Perry,13.0,3.0,10.0
+23,3,7,Rick Perry,10.5,3.0,7.5
+23,4,7,Rick Perry,10.5,2.0,8.5
+23,5,7,Rick Perry,8.5,1.0,7.5
+23,6,7,Rick Perry,8.5,1.0,7.5
+23,7,7,Rick Perry,7.0,1.0,6.0
+25,1,7,Barbara Corcoran,13.0,3.0,10.0
+25,1,9,Debbie Gibson,10.0,1.0,9.0
+25,2,7,Barbara Corcoran,13.0,3.0,10.0
+25,2,9,Debbie Gibson,7.5,1.0,6.5
+25,3,7,Barbara Corcoran,10.5,2.0,8.5
+25,3,9,Debbie Gibson,10.5,1.0,9.5
+25,4,7,Barbara Corcoran,10.5,2.0,8.5
+25,4,9,Debbie Gibson,10.5,1.0,9.5
+25,5,7,Barbara Corcoran,9.0,3.0,6.0
+25,5,9,Debbie Gibson,9.0,1.0,8.0
+25,6,7,Barbara Corcoran,8.0,3.0,5.0
+25,7,7,Barbara Corcoran,7.0,4.0,3.0
+29,1,12,Carole Baskin,15.0,4.0,11.0
+29,2,12,Carole Baskin,12.5,4.0,8.5
+29,3,12,Carole Baskin,13.0,3.0,10.0
+29,4,12,Carole Baskin,12.5,2.0,10.5
+31,1,0,Jason Lewis,15.0,1.0,14.0
+31,1,13,Vinny Guadagnino,16.0,2.0,14.0
+31,2,0,Jason Lewis,15.0,2.0,13.0
+31,2,13,Vinny Guadagnino,8.5,1.0,7.5
+31,3,0,Jason Lewis,13.5,2.0,11.5
+31,3,13,Vinny Guadagnino,12.0,1.0,11.0
+31,4,0,Jason Lewis,12.0,1.0,11.0
+31,5,0,Jason Lewis,11.0,1.0,10.0
+31,6,0,Jason Lewis,8.0,2.0,6.0
+31,7,0,Jason Lewis,6.5,1.0,5.5
+31,8,0,Jason Lewis,6.0,1.0,5.0
+31,9,0,Jason Lewis,4.5,1.0,3.5
+31,10,0,Jason Lewis,2.5,2.0,0.5

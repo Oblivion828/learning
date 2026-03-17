@@ -1,0 +1,11 @@
+Season,Method,Week,Alive_Count,True_Elims,P(Match True Elim),Top_Elim_Contestant,Top_Elim_Prob,Elim_Candidate_Size(p>0.1),Margin_Median,VoteProps_Source
+5,percent,1,12,11,0.333,11,0.333,3,0.0077821011673151474,approx_from_summary:season_05_posterior_vote_summary_20260131_162501.xlsx
+5,percent,2,11,10,0.046,9,0.335,4,0.012605042016806664,approx_from_summary:season_05_posterior_vote_summary_20260131_162501.xlsx
+5,percent,3,10,9,0.331,9,0.331,4,0.012552301255230075,approx_from_summary:season_05_posterior_vote_summary_20260131_162501.xlsx
+5,percent,4,9,8,0.1985,7,0.2825,4,0.012820512820512761,approx_from_summary:season_05_posterior_vote_summary_20260131_162501.xlsx
+5,percent,5,8,7,0.1975,2,0.3545,4,0.015075376884422037,approx_from_summary:season_05_posterior_vote_summary_20260131_162501.xlsx
+5,percent,6,7,6,0.103,5,0.343,4,0.01875219732810128,approx_from_summary:season_05_posterior_vote_summary_20260131_162501.xlsx
+5,percent,7,6,5,0.2845,5,0.2845,5,0.028645814840223632,approx_from_summary:season_05_posterior_vote_summary_20260131_162501.xlsx
+5,percent,8,5,4,0.2,2,0.3275,5,0.05681483965774063,approx_from_summary:season_05_posterior_vote_summary_20260131_162501.xlsx
+5,percent,9,4,3,0.231,2,0.375,4,0.09698374814617164,approx_from_summary:season_05_posterior_vote_summary_20260131_162501.xlsx
+5,percent,10,3,,,2,0.4425,3,0.15954613674220286,approx_from_summary:season_05_posterior_vote_summary_20260131_162501.xlsx

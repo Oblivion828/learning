@@ -1,0 +1,5 @@
+Season,Method,Week,Alive_Count,True_Elims,P(Match True Elim),Top_Elim_Contestant,Top_Elim_Prob,Elim_Candidate_Size(p>0.1),Margin_Median,VoteProps_Source
+26,percent,1,10,"8,9",0.386,7,0.327,3,0.009523809523809476,approx_from_summary:season_26_posterior_vote_summary_20260131_162501.xlsx
+26,percent,2,8,"6,7",0.33699999999999997,7,0.284,4,0.009528824242228326,approx_from_summary:season_26_posterior_vote_summary_20260131_162501.xlsx
+26,percent,3,6,"3,4,5",0.6375,5,0.259,5,0.02843601895734582,approx_from_summary:season_26_posterior_vote_summary_20260131_162501.xlsx
+26,percent,4,3,,,2,0.506,3,0.15040945703160769,approx_from_summary:season_26_posterior_vote_summary_20260131_162501.xlsx

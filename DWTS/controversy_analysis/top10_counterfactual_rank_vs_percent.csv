@@ -1,0 +1,11 @@
+season,celebrity_name,critical_week,id_offset_used,rank_method_rank,percent_method_rank,rank_difference (percent - rank),bottom2_rank_method,bottom2_percent_method,outcome_flip,max_gap (judge_rank - fan_rank),N_alive_in_critical_week
+31,Jason Lewis,1,0,7.0,8.0,1.0,0,0,0,14.0,16
+31,Vinny Guadagnino,1,0,10.0,10.0,0.0,0,0,0,14.0,16
+29,Carole Baskin,1,0,11.0,10.0,-1.0,0,0,0,11.0,15
+7,Rocco DiSpirito,1,0,4.5,5.0,0.5,0,0,0,10.0,13
+15,Pamela Anderson,1,0,8.5,2.0,-6.5,0,0,0,11.0,13
+9,Kathy Ireland,1,0,3.5,7.0,3.5,0,0,0,11.5,16
+25,Barbara Corcoran,1,0,8.0,9.0,1.0,0,0,0,10.0,13
+25,Debbie Gibson,3,0,4.0,10.0,6.0,0,1,1,9.5,11
+8,Steve-O,2,0,6.0,9.0,3.0,0,0,0,12.0,13
+23,Rick Perry,2,0,7.5,7.0,-0.5,0,0,0,10.0,13
