@@ -1,0 +1,62 @@
+def is_operator(token):
+    return token in ['+', '-', '*', '/', '^']
+
+def is_number(token):
+    try:
+        int(token)
+        return True
+    except ValueError:
+        return False
+
+def infixtopostfix(infix):
+    precedence = {'+': 1, '-': 1, '*': 2, '/': 2, '^': 3}
+    stack = []
+    output = []
+    for token in infix:
+        if is_number(token):
+            output.append(token)
+        elif token == "(":
+            stack.append(token)
+        elif token == ")":
+            while stack and stack[-1] != "(":
+                output.append(stack.pop())
+            stack.pop()
+        elif is_operator(token):
+            while (stack and stack[-1] != "(" and precedence[stack[-1]] >= precedence[token]):
+                output.append(stack.pop())
+            stack.append(token)
+    while stack:
+        output.append(stack.pop())
+
+    return output
+
+def calculate_postfix(postfix):
+    stack = []
+    for token in postfix:
+        if is_number(token):
+            stack.append(int(token))
+        else:
+            b = stack.pop()
+            a = stack.pop()
+            if token == '+':
+                stack.append(a + b)
+            elif token == '-':
+                stack.append(a - b)
+            elif token == '*':
+                stack.append(a * b)
+            elif token == '/':
+                stack.append(a // b)
+            elif token == '^':
+                stack.append(a ** b)
+    return stack[0] if stack else None
+
+def calculator(expression):
+    infix = expression.split()
+    postfix = infixtopostfix(infix)
+    return calculate_postfix(postfix)
+
+N=int(input())
+for _ in range(N):
+    expression = input()
+    result = calculator(expression)
+    print(result)
