@@ -1,0 +1,191 @@
+[
+  {
+    "text": "一块小小的芯片，为什么能完成如此复杂的计算？",
+    "startMs": 600,
+    "endMs": 6933,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "其中一个关键，是数量众多、可以被电信号控制的微小开关。",
+    "startMs": 7333,
+    "endMs": 15400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "今天，我们认识其中很重要的一种：金属氧化物半导体场效应晶体管，简称 MOSFET。",
+    "startMs": 15800,
+    "endMs": 26400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "为了看清原理，我们把器件切开，从侧面观察，并以增强型 N 沟道 MOS 管为例。",
+    "startMs": 26800,
+    "endMs": 37067,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "下方是 P 型半导体衬底，它里面的多数载流子是空穴。",
+    "startMs": 37467,
+    "endMs": 44600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "衬底两侧分别是源区和漏区，它们是 N 型半导体，并与外部的源极、漏极相连。",
+    "startMs": 45000,
+    "endMs": 55167,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "上方是栅极；栅极和半导体之间，有一层很薄的栅氧化绝缘层。",
+    "startMs": 55567,
+    "endMs": 64100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "这层绝缘体让栅极主要通过电场影响下方，而不是依靠栅极电流直接灌入沟道。",
+    "startMs": 64500,
+    "endMs": 74200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "先把源极和衬底接地，并让漏极保持一个较小的正电压。",
+    "startMs": 74600,
+    "endMs": 81933,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "当栅源电压为零时，源区与漏区之间还没有形成明显的电子导电沟道。",
+    "startMs": 82333,
+    "endMs": 90867,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "因此，在这个示意的工作条件下，源漏之间的电流很小，可以把它理解成近似关闭。",
+    "startMs": 91267,
+    "endMs": 101667,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "现在，以源极为参考，缓慢提高栅极电压。栅极上的正电荷产生电场。",
+    "startMs": 102067,
+    "endMs": 112000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "电场把衬底表面带正电的空穴推离，使表面附近的空穴减少。",
+    "startMs": 112400,
+    "endMs": 120267,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "这些空穴离开后，局部露出带负电的固定受主离子，形成耗尽区。",
+    "startMs": 120667,
+    "endMs": 129067,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "固定离子并不是沿着器件流动的电子；此时源漏之间仍然只有较小的电流。",
+    "startMs": 129467,
+    "endMs": 138367,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "继续提高栅压，电场使半导体表面聚集越来越多的电子。",
+    "startMs": 138767,
+    "endMs": 145967,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "当表面进入强反型，栅极下方就形成了连接源区和漏区的电子沟道。",
+    "startMs": 146367,
+    "endMs": 154967,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "形成沟道的重要参考值叫阈值电压。它不是一道完美的开关门槛。",
+    "startMs": 155367,
+    "endMs": 164067,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "阈值以下也可能存在亚阈值电流；阈值附近的变化是连续的。",
+    "startMs": 164467,
+    "endMs": 171867,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "有了沟道，如果漏极电位高于源极，电子便会有从源极向漏极的净运动。",
+    "startMs": 172267,
+    "endMs": 181267,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "我们通常定义的传统电流方向与电子运动方向相反，也就是从漏极指向源极。",
+    "startMs": 181667,
+    "endMs": 191133,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "在其他条件不变、源漏电压较小的情况下，较高的栅压通常带来更强的沟道导电能力。",
+    "startMs": 191533,
+    "endMs": 202067,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "可以把栅极想成水龙头的控制部分：它改变通道的通畅程度。",
+    "startMs": 202467,
+    "endMs": 210233,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "但这只是类比。真实的栅极隔着绝缘层，主要依靠电场控制半导体表面的电荷。",
+    "startMs": 210633,
+    "endMs": 220867,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "现在回到开头的问题：一个电压怎样控制另一个电路里的电流？",
+    "startMs": 221267,
+    "endMs": 228833,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "答案是，栅压先改变半导体表面，进而改变沟道，再影响源极与漏极之间的电流。",
+    "startMs": 229233,
+    "endMs": 239367,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "这就是我们今天认识的 MOSFET：一个由电场控制沟道的基本电子器件。",
+    "startMs": 239767,
+    "endMs": 248000,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

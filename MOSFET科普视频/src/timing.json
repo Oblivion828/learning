@@ -1,0 +1,195 @@
+{
+  "fps": 30,
+  "durationFrames": 7482,
+  "items": [
+    {
+      "scene": "intro",
+      "text": "一块小小的芯片，为什么能完成如此复杂的计算？",
+      "index": 0,
+      "startFrame": 18,
+      "durationFrames": 190
+    },
+    {
+      "scene": "intro",
+      "text": "其中一个关键，是数量众多、可以被电信号控制的微小开关。",
+      "index": 1,
+      "startFrame": 220,
+      "durationFrames": 242
+    },
+    {
+      "scene": "intro",
+      "text": "今天，我们认识其中很重要的一种：金属氧化物半导体场效应晶体管，简称 MOSFET。",
+      "index": 2,
+      "startFrame": 474,
+      "durationFrames": 318
+    },
+    {
+      "scene": "structure",
+      "text": "为了看清原理，我们把器件切开，从侧面观察，并以增强型 N 沟道 MOS 管为例。",
+      "index": 3,
+      "startFrame": 804,
+      "durationFrames": 308
+    },
+    {
+      "scene": "structure",
+      "text": "下方是 P 型半导体衬底，它里面的多数载流子是空穴。",
+      "index": 4,
+      "startFrame": 1124,
+      "durationFrames": 214
+    },
+    {
+      "scene": "structure",
+      "text": "衬底两侧分别是源区和漏区，它们是 N 型半导体，并与外部的源极、漏极相连。",
+      "index": 5,
+      "startFrame": 1350,
+      "durationFrames": 305
+    },
+    {
+      "scene": "structure",
+      "text": "上方是栅极；栅极和半导体之间，有一层很薄的栅氧化绝缘层。",
+      "index": 6,
+      "startFrame": 1667,
+      "durationFrames": 256
+    },
+    {
+      "scene": "structure",
+      "text": "这层绝缘体让栅极主要通过电场影响下方，而不是依靠栅极电流直接灌入沟道。",
+      "index": 7,
+      "startFrame": 1935,
+      "durationFrames": 291
+    },
+    {
+      "scene": "off",
+      "text": "先把源极和衬底接地，并让漏极保持一个较小的正电压。",
+      "index": 8,
+      "startFrame": 2238,
+      "durationFrames": 220
+    },
+    {
+      "scene": "off",
+      "text": "当栅源电压为零时，源区与漏区之间还没有形成明显的电子导电沟道。",
+      "index": 9,
+      "startFrame": 2470,
+      "durationFrames": 256
+    },
+    {
+      "scene": "off",
+      "text": "因此，在这个示意的工作条件下，源漏之间的电流很小，可以把它理解成近似关闭。",
+      "index": 10,
+      "startFrame": 2738,
+      "durationFrames": 312
+    },
+    {
+      "scene": "depletion",
+      "text": "现在，以源极为参考，缓慢提高栅极电压。栅极上的正电荷产生电场。",
+      "index": 11,
+      "startFrame": 3062,
+      "durationFrames": 298
+    },
+    {
+      "scene": "depletion",
+      "text": "电场把衬底表面带正电的空穴推离，使表面附近的空穴减少。",
+      "index": 12,
+      "startFrame": 3372,
+      "durationFrames": 236
+    },
+    {
+      "scene": "depletion",
+      "text": "这些空穴离开后，局部露出带负电的固定受主离子，形成耗尽区。",
+      "index": 13,
+      "startFrame": 3620,
+      "durationFrames": 252
+    },
+    {
+      "scene": "depletion",
+      "text": "固定离子并不是沿着器件流动的电子；此时源漏之间仍然只有较小的电流。",
+      "index": 14,
+      "startFrame": 3884,
+      "durationFrames": 267
+    },
+    {
+      "scene": "inversion",
+      "text": "继续提高栅压，电场使半导体表面聚集越来越多的电子。",
+      "index": 15,
+      "startFrame": 4163,
+      "durationFrames": 216
+    },
+    {
+      "scene": "inversion",
+      "text": "当表面进入强反型，栅极下方就形成了连接源区和漏区的电子沟道。",
+      "index": 16,
+      "startFrame": 4391,
+      "durationFrames": 258
+    },
+    {
+      "scene": "inversion",
+      "text": "形成沟道的重要参考值叫阈值电压。它不是一道完美的开关门槛。",
+      "index": 17,
+      "startFrame": 4661,
+      "durationFrames": 261
+    },
+    {
+      "scene": "inversion",
+      "text": "阈值以下也可能存在亚阈值电流；阈值附近的变化是连续的。",
+      "index": 18,
+      "startFrame": 4934,
+      "durationFrames": 222
+    },
+    {
+      "scene": "flow",
+      "text": "有了沟道，如果漏极电位高于源极，电子便会有从源极向漏极的净运动。",
+      "index": 19,
+      "startFrame": 5168,
+      "durationFrames": 270
+    },
+    {
+      "scene": "flow",
+      "text": "我们通常定义的传统电流方向与电子运动方向相反，也就是从漏极指向源极。",
+      "index": 20,
+      "startFrame": 5450,
+      "durationFrames": 284
+    },
+    {
+      "scene": "flow",
+      "text": "在其他条件不变、源漏电压较小的情况下，较高的栅压通常带来更强的沟道导电能力。",
+      "index": 21,
+      "startFrame": 5746,
+      "durationFrames": 316
+    },
+    {
+      "scene": "analogy",
+      "text": "可以把栅极想成水龙头的控制部分：它改变通道的通畅程度。",
+      "index": 22,
+      "startFrame": 6074,
+      "durationFrames": 233
+    },
+    {
+      "scene": "analogy",
+      "text": "但这只是类比。真实的栅极隔着绝缘层，主要依靠电场控制半导体表面的电荷。",
+      "index": 23,
+      "startFrame": 6319,
+      "durationFrames": 307
+    },
+    {
+      "scene": "recap",
+      "text": "现在回到开头的问题：一个电压怎样控制另一个电路里的电流？",
+      "index": 24,
+      "startFrame": 6638,
+      "durationFrames": 227
+    },
+    {
+      "scene": "recap",
+      "text": "答案是，栅压先改变半导体表面，进而改变沟道，再影响源极与漏极之间的电流。",
+      "index": 25,
+      "startFrame": 6877,
+      "durationFrames": 304
+    },
+    {
+      "scene": "recap",
+      "text": "这就是我们今天认识的 MOSFET：一个由电场控制沟道的基本电子器件。",
+      "index": 26,
+      "startFrame": 7193,
+      "durationFrames": 247
+    }
+  ]
+}
